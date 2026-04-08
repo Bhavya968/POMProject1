@@ -12,11 +12,3 @@ def test_case(setup):
    sleep(2)
    reg_page.click_reg()
    sleep(2)
-# (.venv) PS C:\Users\admin\PycharmProjects\PythonProject\Page_Object_Model_E23\Scripts> pytest test_demoqspi.py -vs
-# =============================================================== test session starts ===============================================================
-# platform win32 -- Python 3.12.10, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\admin\PycharmProjects\PythonProject\Page_Object_Model_E23\.venv\Scripts\python.exe
-# cachedir: .pytest_cache
-# rootdir: C:\Users\admin\PycharmProjects\PythonProject\Page_Object_Model_E23\Scripts
-# collected 1 item
-#
-# test_demoqspi.py::test_case PASSED
